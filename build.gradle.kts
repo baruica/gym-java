@@ -1,6 +1,6 @@
 plugins {
     java
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.autonomousapps.dependency-analysis") version "3.20.4"
 }
 
